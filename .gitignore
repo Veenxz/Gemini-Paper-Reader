@@ -1,0 +1,42 @@
+# Python cache and virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+.venv-pack/
+.tools/
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+*.pkg
+*.exe
+*.log
+*.spec
+
+# Local runtime data
+outputs/
+output/
+images/
+Img/
+todo/
+Archive/
+PDFs/
+
+# Local config and secrets
+.env
+.env.*
+*.env
+.gpr_config*.json
+apikey.txt
+api_key.txt
+*.key
+GPR-API*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
